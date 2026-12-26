@@ -7,8 +7,6 @@ export default async function ProtectedLayout({
 }) {
     await requireAuth()
     return (
-        <div className="flex min-h-full flex-1 flex-col items-center justify-center bg-black px-4 py-12">
-            <div className="w-full max-w-sm">{children}</div>
-        </div>
+        <div className="min-h-svh">{children}</div>
     );
 }
