@@ -19,7 +19,6 @@ import Link from 'next/link';
 import { GithubSignInForm } from '@/features/auth/components/github-sign-in-form';
 
 
-
 export const metadata: Metadata = {
     title: "Sign in",
     description: "Sign in to ReviewPilot Code Reviewer with your GitHub account.",
