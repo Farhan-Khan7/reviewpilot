@@ -34,7 +34,7 @@ export default function RootLayout({
       suppressHydrationWarning
       suppressContentEditableWarning
     >
-      <body className="min-h-full flex flex-col">
+      <body className="min-h-full flex flex-col" suppressHydrationWarning>
         <QueryProvider>
           <ThemeProvider
             attribute="class"
